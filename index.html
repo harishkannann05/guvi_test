@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Quiz Master | DevOps & Kubernetes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-decor">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+    </div>
+
+    <div class="container">
+        <!-- Home Screen -->
+        <section id="home-screen" class="active">
+            <header>
+                <h1 class="glow-text">Cloud Quiz Master</h1>
+                <p class="subtitle">Test your expertise in DevOps and Kubernetes</p>
+            </header>
+
+            <div class="quiz-selection">
+                <button class="select-card" id="start-devops">
+                    <div class="icon">♾️</div>
+                    <div class="content">
+                        <h3>DevOps Essentials</h3>
+                        <p>Jenkins, CI/CD, and Automation</p>
+                    </div>
+                </button>
+
+                <button class="select-card" id="start-k8s">
+                    <div class="icon">☸️</div>
+                    <div class="content">
+                        <h3>Kubernetes Mastery</h3>
+                        <p>Orchestration, Pods, and Clusters</p>
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section id="quiz-screen">
+            <div class="quiz-header">
+                <button id="back-btn">← Home</button>
+                <span id="quiz-title">Quiz Topic</span>
+                <span id="progress-text">Question 1 of 10</span>
+            </div>
+
+            <div class="progress-bar-container">
+                <div id="progress-bar-fill"></div>
+            </div>
+
+            <div class="question-container glass">
+                <h2 id="question-text">Loading question...</h2>
+                <div id="options-container" class="options-grid">
+                    <!-- Options buttons will be injected here -->
+                </div>
+            </div>
+
+            <div class="quiz-footer">
+                <button id="next-btn" class="hidden">Next Question →</button>
+            </div>
+        </section>
+
+        <!-- Results Screen -->
+        <section id="result-screen">
+            <div class="glass result-card">
+                <div id="result-emoji">🏆</div>
+                <h2>Quiz Completed!</h2>
+                <div class="score-display">
+                    <span id="final-score">0</span> / <span id="total-questions">0</span>
+                </div>
+                <p id="result-message">Great job! You have a solid understanding of the concepts.</p>
+                <button id="restart-btn">Restart Quiz</button>
+            </div>
+        </section>
+    </div>
+
+    <footer class="site-footer">
+        Developed by <span class="footer-name">Harish</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
